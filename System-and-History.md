@@ -9,7 +9,7 @@ attempts to reconstruct and narrate major shifts from memory and surviving proto
 <p align="center">
   <img src="./assets/xbk-original-recreation.gif" alt="">
   <br>
-  <caption>
+  <caption align="center">
     A recreation of <i>Blok</i> as of September 2021.
   </caption>
 </p>
