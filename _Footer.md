@@ -1,4 +1,1 @@
-Experimental Blok Wiki. 
-
-> [!WARNING]
-> This wiki is under construction.
+Experimental Blok Wiki. This wiki is under construction.
